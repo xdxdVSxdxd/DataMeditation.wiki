@@ -30,4 +30,4 @@ At the prompt to `\. DataMeditation.sql` to run the script that creates the DB.
 
 # 3) Done
 
-You can continue to [Configure](Configure)
+You can continue to [Configure and Participate](Configure-and-Participate)
