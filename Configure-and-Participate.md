@@ -44,6 +44,9 @@ On the **last day**, a new link will appear in the menu, at a certain time, allo
 
 _What we do ask you is to reflect on them, and to share your reflections with someone else_, to explore and understand our changing relationship with the rest of society, with our loved ones, with our friends and neighbours, with our colleagues etc, and the role which data and computation are having in these transformations.
 
+**IMPORTANT NOTE:** also reflect how realty in the digital realm can be really different. You could wear all the physical or digital masks you want, and still this would only be a partial impediment towards us collecting data about you: you IP address, the mobile network you're using, what browser you're using and how, the way that you type and you move your mouse, when you're online and when you are not. We would not even need to know that your name is _Jhon Smith_: we could just train an AI on all the masses of data that we can collect, to be able to classify all the _John Smiths_ of the world, in ways that serve our purposes, to recognize you as soon as we see you, even the first time, because you are similar to some of the millions of people we have seen before, and we can tell.
+**_This is a crucial transformation, for which defense/offense is only a very partial answer. The other is to embrace new ways for data and computation, and establish new alliances with computational agents which are cultural, existential, relational, social._**
+
 **EACH DAY** – after the rituals and after the encounter with your other – another function will appear on the menu, under the form of the **go to assembly** button. Which is exactly what it says: it takes you to a virtual assembly on _jit.si_ where we will all meet (and, depending on the objectives of your Data Meditation's Host, could also be open for the general public).
 
 There **in the Assembly** we will be able to have a conversation:
