@@ -57,4 +57,49 @@ There **in the Assembly** we will be able to have a conversation:
 
 # If you're the Host
 
+To configure your Data Meditation, you can use the _ritual.json_ which is in the [data folder](https://github.com/xdxdVSxdxd/DataMeditation/blob/master/data/ritual.json).
 
+It is very straightforward: it's a JSON file with sections and properties which can be modified to change how the thing works:
+
+* _refreshtimems_: a number, indicating in milliseconds how often the app checks on the server if something new happened; for example, 5000 means every 5 seconds. A smaller number means that changes will propagate sooner through the ritual, but at the cost of increased need to access the network (which, for example, for some mobile users might cost something)
+* _assemblyjitsymeet_: a string, containing the link to the Jitsy meet for the assembly. It even works if it's not a Jitsy, but some other platform like Google Meet, Whereby, etc
+* _finalday_: the date of the final daye (when people will be able to meet their other if they want); it is in the format `DD MMM YYYY`, for example `20 Jul 2020`
+* _referencetimezone_: the timezone to which all times are converted, to allow seeing the changes at the same time
+
+The **ritual** section:
+
+* _starttime_ and _endtime_: the start and end time for the ritual everyday, expressed in the format `HH:MM:SS`, in 24h style; this means that between these times the _ritual_ menu option will be visible
+* _minutestoconsideronline_: the number of minutes for the user to be considered online in the ritual; for example, if it says 2, it means that if I go to the ritual and there's not enough people to start yet, I can decide to go to another webpage to do something in the meanwhile, while I wait, and sill, for 2 minutes, I will be considered online; it is used to minimize deadlocks
+* _atleastthispartofgrouptostartritual_: a number <=1; it says how many people must be present to start the ritual; if there are 12 people in the group, and this number says _0.5_, it means that at least half of the people must be present to start the ritual, 6
+* _waitingforothers_: a message to show while we wait for the others
+* _minutebass_, _hourbass_, _atmosphere_: three absolute (or relative to the _index.html_ file) URLs indicating a MP3, WAV or OGG soundfile for the rythimic sounds played at regular intervals during the rituals, and for the sound used as atmosphere (usually a pad or synth)
+
+The **couplesmeet** section:
+
+* _starttime_, _endtime_: the start time and end time _of the last day_ (as configured earlier) in which the menu option to meet our other is available
+
+The **assembly** section:
+
+* _eachdaystarttime_, _eachdayendtime_: when is the assembly button available in the menu each day
+* _finaldaystarttime_, _finaldayendtime_: when is the assembly button available in the menu _the last day_ (so that it can be coordinated with the "meet the other" phase)
+
+The **datatocollect** section:
+
+* it's a JSON Array of JSON Objects like these ones:
+
+```JSON
+{
+	"label": "a label for the data",
+	"fieldid": "an_id_for_the_data_with_no_spaces",
+	"type": "the type of the data",
+	"positions": [ 
+		["value","soundfile URL"],
+	        ....
+        ]
+}
+```
+
+Where:
+
+* _the type of the data_ can be **switch** (a radio button), **select** (a select menu), **note** (an input field), **range** (a value betweenn min/max, _not implemented yet_)
+* _positions_: a JSON Array which contains a list of JSON Arrays with two elements: the value of the element (of the radio button or of the dropdown) and the URL of a MP3, WAV or OGG soundfile which will be used to represent the value in the sonification (_TODO: add elements to indicate color, icon, etc, to represent the value in other ways_)
