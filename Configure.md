@@ -19,8 +19,42 @@ _What data?_ To hell if I know! Each host can configure the data that is collect
 
 The ritual is composed of different stages:
 
-* _at the beginning_ **people are divided into couples**. Not even the Host knows what the couples are, unless they sneak peek into the database. 
+* _at the beginning_ **people are divided into couples**. Not even the Host knows what the couples are, unless they sneak peek into the database.
+* the idea behind the ritual is to take some time for ourselves, and use it to try to understand our lives a little better, through data, and to also try to understand _Others_ by comparing their data with ours
+* each day, during the ritual, you will be able to experience your data and the data from _Your Other_, along a timeline of the day that has just passed: you will _see and hear_ **YOUR data on the left side** and **the data from YOUR OTHER on the right**
 
+Who **YOUR OTHER** is will only be _revealed on the LAST DAY_. (when is the last day? _Ask your Data Meditation Host_ ). In this way, you will have the chance to know another person only through their data, and you will be obliged to compare your data to theirs, trying to understand the differences and similarities: 
+
+* does he/she wake up before or after me? 
+* Does he/she use the bus? 
+* Is it a sigle person, or are they sharing the account? 
+* _we will be able to ask ourselves these and other questions_
+
+On the **last day**, a new link will appear in the menu, at a certain time, allowing you to **meet your Other**: if you click it you will have the possibility to go into a _secret_ [videoconferencing platform](https://meet.jit.si/), built just for _you_ and _your other_.
+
+**Different people might have different feeling about revealing themselves to their other**, also depending on the context, and we don't force you do do anything:
+
+* you could just go
+* you could go and leave you webcam and/or microphone off
+* you could use software such as [SnapCam](https://snapcamera.snapchat.com/) to wear a digital mask or an avatar
+* you could go and use a physical/analogue mask onto your face/body
+* you could not go at all
+
+**These are all decisions that make sense.** 
+
+_What we do ask you is to reflect on them, and to share your reflections with someone else_, to explore and understand our changing relationship with the rest of society, with our loved ones, with our friends and neighbours, with our colleagues etc, and the role which data and computation are having in these transformations.
+
+**EACH DAY** – after the rituals and after the encounter with your other – another function will appear on the menu, under the form of the **go to assembly** button. Which is exactly what it says: it takes you to a virtual assembly on _jit.si_ where we will all meet (and, depending on the objectives of your Data Meditation's Host, could also be open for the general public).
+
+There **in the Assembly** we will be able to have a conversation:
+
+* what was your experience like?
+* can you really understand someone else through data? what data?
+* opportunties for expression and the dangers to privacy?
+* what can you do with it?
+* who can express in it? individuals? anonymous people? collective, temporary, transitive identities? condos, offices, schools, neighbourhoods, regions? can we start attaching sensors to trees, animals, the sea, and start meditating with them, too?
+* _and, of course, we can and should decide all together where to take these new, possibilistic rituals for inhabiting the planet_
 
 # If you're the Host
+
 
