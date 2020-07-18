@@ -35,7 +35,7 @@ On the **last day**, a new link will appear in the menu, at a certain time, allo
 **Different people might have different feeling about revealing themselves to their other**, also depending on the context, and we don't force you do do anything:
 
 * you could just go
-* you could go and leave you webcam and/or microphone off
+* you could go and leave your and/or microphone off
 * you could use software such as [SnapCam](https://snapcamera.snapchat.com/) to wear a digital mask or an avatar
 * you could go and use a physical/analogue mask onto your face/body
 * you could not go at all
@@ -103,6 +103,15 @@ Where:
 
 * _the type of the data_ can be **switch** (a radio button), **select** (a select menu), **note** (an input field), **range** (a value betweenn min/max, _not implemented yet_)
 * _positions_: a JSON Array which contains a list of JSON Arrays with two elements: the value of the element (of the radio button or of the dropdown) and the URL of a MP3, WAV or OGG soundfile which will be used to represent the value in the sonification (_TODO: add elements to indicate color, icon, etc, to represent the value in other ways_)
+
+## Advices
+
+Some things to keep in mind:
+
+* ask participants to dedicate some time to this, to explore new possibilities and opportunities
+* ask participants to think how they will do this: will they use their mobile phones to collect their data and their desktop or laptops to do the rituals and the assemblies? Can they login from their mobiles? Will they be at home when the rituals and assemblies? If they do the rituals from their mobiles: will they bring their headphones with them? Will there be network coverage? And similar. It's all very simple if you take care about the details. Think about how many things we do that we take for granted now: take our house keys when we leave, bring our credit card and remember the pin, etc. It's similar.
+* suggest to the participants that they find a nice place/setting for the ritual: somewhere they can be comfortable and concentrated at that time, for the 15 minutes or so that are required for the ritual; it helps to be seated comfortably, to breathe with our stomachs, to not having interuptions, to focus
+* [more indications are coming]
 
 
 ***
