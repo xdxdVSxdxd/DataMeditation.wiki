@@ -103,3 +103,9 @@ Where:
 
 * _the type of the data_ can be **switch** (a radio button), **select** (a select menu), **note** (an input field), **range** (a value betweenn min/max, _not implemented yet_)
 * _positions_: a JSON Array which contains a list of JSON Arrays with two elements: the value of the element (of the radio button or of the dropdown) and the URL of a MP3, WAV or OGG soundfile which will be used to represent the value in the sonification (_TODO: add elements to indicate color, icon, etc, to represent the value in other ways_)
+
+
+***
+
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licenza Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/InteractiveResource" property="dct:title" rel="dct:type">Data Meditations</span> di<a xmlns:cc="http://creativecommons.org/ns#" href="https://www.he-r.it/" property="cc:attributionName" rel="cc:attributionURL">HER: She Loves Data – Salvatore Iaconesi</a> è distribuito con Licenza <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 4.0 Internazionale</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/xdxdVSxdxd/DataMeditation" rel="dct:source">https://github.com/xdxdVSxdxd/DataMeditation</a>.<br />Permessi ulteriori rispetto alle finalità della presente licenza possono essere disponibili presso <a xmlns:cc="http://creativecommons.org/ns#" href="https://www.he-r.it/" rel="cc:morePermissions">https://www.he-r.it/</a>.
