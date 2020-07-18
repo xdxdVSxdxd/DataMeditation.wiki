@@ -27,7 +27,8 @@ Who **YOUR OTHER** is will only be _revealed on the LAST DAY_. (when is the last
 
 * does he/she wake up before or after me? 
 * Does he/she use the bus? 
-* Is it a sigle person, or are they sharing the account? 
+* Is it a sigle person, or are they sharing the account?
+* Is it a human being or an AI or ?
 * _we will be able to ask ourselves these and other questions_
 
 On the **last day**, a new link will appear in the menu, at a certain time, allowing you to **meet your Other**: if you click it you will have the possibility to go into a _secret_ [videoconferencing platform](https://meet.jit.si/), built just for _you_ and _your other_.
