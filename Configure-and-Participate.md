@@ -108,6 +108,78 @@ Where:
 * _the type of the data_ can be **switch** (a radio button), **select** (a select menu), **note** (an input field), **range** (a value betweenn min/max, _not implemented yet_)
 * _positions_: a JSON Array which contains a list of JSON Arrays with two elements: the value of the element (of the radio button or of the dropdown) and the URL of a MP3, WAV or OGG soundfile which will be used to represent the value in the sonification (_TODO: add elements to indicate color, icon, etc, to represent the value in other ways_)
 
+## Engagement
+
+You can give istructions like these sample ones to your participants:
+
+```
+Dear Data Meditations participants
+
+thank for joinig into our experiment in data, computation and consciousness about ourselves and the others! :)
+
+You can access the ritual interface here:
+
+https://URLWhereYouHaveInstalledTheApplication.com
+
+choose a login and password, and in Group ID insert [CODE YOU WISH TO GIVE YOUR GROUP]
+
+Click ACCESS
+
+It will ask you if you would like to register: answer OK
+
+Click ACCESS again to enter.
+
+During your day, whenever you can/want, use the COLLECT DATA function to collect data about yourselves. You can do it as many times as you want, each day. The idea is to try to use data to describe our days, like a diary, so that even others will be able to perceive something about you. Make it autobiographicall.
+
+At [CONFIGURED TIME] ([CONFIGURED TIMEZONE]) the RITUAL item will appear in the menu: click it.
+
+You will see a list of the subjects in the group: they will progressively turn ORANGE, as they arrive to the ritual.
+
+As soon as enough of them have turned orange, the JOIN RITUAL button will appear: click it.
+
+A short meditative experience will start, lasting about 10-15 minutes.
+
+Make sure to have time, be comfortable, relaxed and concentrated.
+
+Breathe well, and look at the screen.
+
+You will see your day, through data.
+
+YOUR data will be seen/heard on the LEFT.
+The OTHER's data will be seen/heard on the RIGHT.
+
+You cannot know who is your OTHER, as of now. It is another person who has been randomly chosen for you in the group.
+
+By Meditating, try to understand something about YOU and about your OTHER, both independently and by comparing through your data.
+
+The last day, at [CONFIGURED TIME] ([CONFIGURED TIME ZONE]) the item to MEET YOUR OTHER will become available in the menu: if you wish you can click it to access a videoconference to meet and discuss.
+
+Each day, at [CONFIGURED TIME] ([CONFIGURED TIME ZONE]) the item to ASSEMBLY will become available in the menu: you can click if for a collective video chat.
+
+More information is available here:
+https://github.com/xdxdVSxdxd/DataMeditation/wiki
+
+Thanks to you all! Be well and meditate!
+```
+
+When all your participants have joined in, and before the first ritual starts, you have to generate the couples.
+
+You can do this by visiting this URL once (if you do it more than once, the couples will change):
+
+`https://URLWhereYouHaveInstalledTheApplication.com/API/?cmd=createcouples&groupid=[the ID of the GROUP]&link=[prefix for the links to the couples video chat]`
+
+where:
+
+* **[the ID of the GROUP]** is the CODE you gave to your group
+* **[prefix for the links to the couples video chat]** is something like this `https://meet.jit.si/ANicePrefix` because suffixes will be generated for each couple to have a secret video chat for them
+
+If for any reason you want to remove the couples you can do:
+
+`https://URLWhereYouHaveInstalledTheApplication.com/API/?cmd=removecouples&groupid=[the ID of the GROUP]
+
+
+
+
 ## Advices
 
 Some things to keep in mind:
