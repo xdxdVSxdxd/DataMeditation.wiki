@@ -141,6 +141,8 @@ A short meditative experience will start, lasting about 10-15 minutes.
 
 Make sure to have time, be comfortable, relaxed and concentrated.
 
+If you can, wear stereo headpones: in this way it will be more immersive, you will be able to feel the data on your left/right, and it will also be a clue for other people that you do not wish to be disturbed.
+
 Breathe well, and look at the screen.
 
 You will see your day, through data.
